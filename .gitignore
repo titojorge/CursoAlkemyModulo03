@@ -1,0 +1,25 @@
+# Dependencias (en cualquier nivel del proyecto)
+node_modules/
+**/node_modules/
+
+# Artefactos de build y tests
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

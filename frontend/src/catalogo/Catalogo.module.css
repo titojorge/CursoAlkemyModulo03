@@ -1,0 +1,20 @@
+.catalogo {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.titulo {
+  margin: 0 0 1.5rem;
+  font-size: 1.75rem;
+  color: #3d2b1f;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
